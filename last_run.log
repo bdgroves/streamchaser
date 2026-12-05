@@ -1,0 +1,36 @@
+2026-12-05 14:34:13  INFO      STREAMCHASER · Sierra Nevada watersheds
+2026-12-05 14:34:13  INFO        USGS IV  site=11276500  period=P7D
+2026-12-05 14:34:17  ERROR     Tuolumne R at Hetch Hetchy: no data (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))
+2026-12-05 14:34:17  INFO        USGS IV  site=11274790  period=P7D
+2026-12-05 14:34:38  WARNING     STAT min timed out — skipping
+2026-12-05 14:35:26  INFO        Stats (20 yrs): {'high': 400.0, 'mean': 101.0, 'p25': 34.0, 'median': 71.0, 'p75': 125.0}
+2026-12-05 14:35:50  INFO      Tuolumne R Grand Canyon: 97.5 cfs · nothing unusual
+2026-12-05 14:35:50  INFO        USGS IV  site=11276900  period=P7D
+2026-12-05 14:36:07  WARNING     STAT min timed out — skipping
+2026-12-05 14:36:44  WARNING     STAT P75 timed out — skipping
+2026-12-05 14:36:44  INFO        Stats (58 yrs): {'high': 337.0, 'mean': 90.0, 'p25': 47.0, 'median': 57.0}
+2026-12-05 14:36:53  INFO      Tuolumne R BL Early Intake: 52.5 cfs · nothing unusual
+2026-12-05 14:36:53  INFO        USGS IV  site=11289650  period=P7D
+2026-12-05 14:38:02  INFO        Stats (55 yrs): {'low': 10.0, 'high': 5860.0, 'mean': 640.0, 'p25': 175.0, 'median': 284.0, 'p75': 406.0}
+2026-12-05 14:38:23  INFO      Tuolumne R BL LaGrange Dam: 194.0 cfs · nothing unusual
+2026-12-05 14:38:23  INFO        USGS IV  site=11290000  period=P7D
+2026-12-05 14:38:40  WARNING     STAT min timed out — skipping
+2026-12-05 14:39:23  INFO        Stats (86 yrs): {'high': 9880.0, 'mean': 1080.0, 'p25': 283.0, 'median': 701.0, 'p75': 1370.0}
+2026-12-05 14:39:39  INFO      Tuolumne R at Modesto: 181.0 cfs · nothing unusual
+2026-12-05 14:39:39  INFO        USGS IV  site=11264500  period=P7D
+2026-12-05 14:40:41  INFO        Stats (111 yrs): {'low': 5.44, 'high': 798.0, 'mean': 64.0, 'p25': 18.0, 'median': 43.0, 'p75': 71.0}
+2026-12-05 14:40:54  INFO      Merced R at Happy Isles: 58.1 cfs · nothing unusual
+2026-12-05 14:40:54  INFO        USGS IV  site=11266500  period=P7D
+2026-12-05 14:41:46  INFO        Stats (110 yrs): {'low': 14.0, 'high': 1900.0, 'mean': 132.0, 'p25': 38.0, 'median': 80.0, 'p75': 144.0}
+2026-12-05 14:42:01  INFO      Merced R at Pohono Bridge: 120.0 cfs · nothing unusual
+2026-12-05 14:42:01  INFO        USGS IV  site=11303000  period=P7D
+2026-12-05 14:43:13  INFO        Stats (85 yrs): {'low': 21.0, 'high': 23500.0, 'mean': 823.0, 'p25': 220.0, 'median': 328.0, 'p75': 611.0}
+2026-12-05 14:43:28  INFO      Stanislaus R at Ripon: 228.0 cfs · nothing unusual
+2026-12-05 14:43:28  INFO        USGS IV  site=11284400  period=P7D
+2026-12-05 14:44:24  INFO        Stats (57 yrs): {'low': 0.0, 'high': 161.0, 'mean': 4.5, 'p25': 0.0, 'median': 0.12, 'p75': 0.97}
+2026-12-05 14:44:39  INFO      Big Creek @ Whites Gulch: 0.6 cfs · nothing unusual
+2026-12-05 14:44:39  INFO        USGS IV  site=11278300  period=P7D
+2026-12-05 14:45:28  WARNING     STAT P50 error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-05 14:45:33  INFO        Stats (66 yrs): {'low': 1.4, 'high': 725.0, 'mean': 64.0, 'p25': 13.0, 'p75': 28.0}
+2026-12-05 14:45:44  INFO      Cherry Creek NR Early Intake: 22.4 cfs · nothing unusual
+2026-12-05 14:45:44  INFO      Nothing unusual on any river. Silent run.

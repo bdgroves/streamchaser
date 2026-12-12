@@ -1,0 +1,44 @@
+2026-12-12 08:53:03  INFO      STREAMCHASER · Sierra Nevada watersheds
+2026-12-12 08:53:03  INFO        USGS IV  site=11276500  period=P7D
+2026-12-12 08:53:08  ERROR     Tuolumne R at Hetch Hetchy: no data (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))
+2026-12-12 08:53:08  INFO        USGS IV  site=11274790  period=P7D
+2026-12-12 08:54:50  INFO        Stats (20 yrs): {'low': 8.58, 'high': 504.0, 'mean': 110.0, 'p25': 33.0, 'median': 72.0, 'p75': 117.0}
+2026-12-12 08:55:05  WARNING     Last-year lookup failed: 503 Server Error:  for url: https://nwis.waterservices.usgs.gov/nwis/iv/?format=json&sites=11274790&parameterCd=00060&startDT=2025-12-12T06%3A54%2B0000&endDT=2025-12-12T08%3A54%2B0000
+2026-12-12 08:55:05  INFO      Tuolumne R Grand Canyon: 60.7 cfs · nothing unusual
+2026-12-12 08:55:05  INFO        USGS IV  site=11276900  period=P7D
+2026-12-12 08:56:00  WARNING     STAT P50 error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-12 08:56:20  INFO        Stats (58 yrs): {'low': 30.0, 'high': 2060.0, 'mean': 138.0, 'p25': 54.0, 'p75': 117.0}
+2026-12-12 08:56:30  INFO      Tuolumne R BL Early Intake: 45.6 cfs · nothing unusual
+2026-12-12 08:56:30  INFO        USGS IV  site=11289650  period=P7D
+2026-12-12 08:57:11  WARNING     STAT P75 error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-12 08:57:11  INFO        Stats (55 yrs): {'low': 10.0, 'high': 4960.0, 'mean': 655.0, 'p25': 175.0, 'median': 288.0}
+2026-12-12 08:57:32  WARNING     Last-year lookup failed: 503 Server Error:  for url: https://nwis.waterservices.usgs.gov/nwis/iv/?format=json&sites=11289650&parameterCd=00060&startDT=2025-12-12T06%3A57%2B0000&endDT=2025-12-12T08%3A57%2B0000
+2026-12-12 08:57:32  INFO      Tuolumne R BL LaGrange Dam: 178.0 cfs · nothing unusual
+2026-12-12 08:57:32  INFO        USGS IV  site=11290000  period=P7D
+2026-12-12 08:59:02  WARNING     STAT P50 timed out — skipping
+2026-12-12 08:59:07  INFO        Stats (86 yrs): {'low': 104.0, 'high': 10700.0, 'mean': 1200.0, 'p25': 291.0, 'p75': 1640.0}
+2026-12-12 08:59:11  WARNING     Last-year lookup failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-12 08:59:11  INFO      Tuolumne R at Modesto: 192.0 cfs · nothing unusual
+2026-12-12 08:59:11  INFO        USGS IV  site=11264500  period=P7D
+2026-12-12 09:00:17  WARNING     STAT P50 error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-12 09:00:30  INFO        Stats (111 yrs): {'low': 4.9, 'high': 1700.0, 'mean': 78.0, 'p25': 20.0, 'p75': 76.0}
+2026-12-12 09:00:47  WARNING     Last-year lookup failed: HTTPSConnectionPool(host='waterservices.usgs.gov', port=443): Read timed out. (read timeout=15)
+2026-12-12 09:00:47  INFO      Merced R at Happy Isles: 48.1 cfs · nothing unusual
+2026-12-12 09:00:47  INFO        USGS IV  site=11266500  period=P7D
+2026-12-12 09:01:04  ERROR     Merced R at Pohono Bridge: no data (HTTPSConnectionPool(host='waterservices.usgs.gov', port=443): Read timed out. (read timeout=15))
+2026-12-12 09:01:04  INFO        USGS IV  site=11303000  period=P7D
+2026-12-12 09:01:36  WARNING     STAT max timed out — skipping
+2026-12-12 09:02:19  WARNING     STAT P50 error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-12 09:02:25  INFO        Stats (85 yrs): {'low': 22.0, 'mean': 701.0, 'p25': 210.0, 'p75': 729.0}
+2026-12-12 09:02:44  WARNING     Last-year lookup failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-12 09:02:44  INFO      Stanislaus R at Ripon: 188.0 cfs · nothing unusual
+2026-12-12 09:02:44  INFO        USGS IV  site=11284400  period=P7D
+2026-12-12 09:03:50  INFO        Stats (57 yrs): {'low': 0.0, 'high': 120.0, 'mean': 5.1, 'p25': 0.02, 'median': 0.52, 'p75': 1.9}
+2026-12-12 09:04:04  WARNING     Last-year lookup failed: 503 Server Error:  for url: https://nwis.waterservices.usgs.gov/nwis/iv/?format=json&sites=11284400&parameterCd=00060&startDT=2025-12-12T07%3A03%2B0000&endDT=2025-12-12T09%3A03%2B0000
+2026-12-12 09:04:04  INFO      Big Creek @ Whites Gulch: 0.3 cfs · nothing unusual
+2026-12-12 09:04:04  INFO        USGS IV  site=11278300  period=P7D
+2026-12-12 09:04:21  WARNING     STAT min timed out — skipping
+2026-12-12 09:05:15  INFO        Stats (66 yrs): {'high': 1380.0, 'mean': 64.0, 'p25': 13.0, 'median': 19.0, 'p75': 36.0}
+2026-12-12 09:05:29  WARNING     Last-year lookup failed: 503 Server Error:  for url: https://nwis.waterservices.usgs.gov/nwis/iv/?format=json&sites=11278300&parameterCd=00060&startDT=2025-12-12T07%3A05%2B0000&endDT=2025-12-12T09%3A05%2B0000
+2026-12-12 09:05:30  INFO      Cherry Creek NR Early Intake: 18.5 cfs · nothing unusual
+2026-12-12 09:05:30  INFO      Nothing unusual on any river. Silent run.

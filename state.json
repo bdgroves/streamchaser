@@ -1,0 +1,15 @@
+{
+ "networks": {
+  "bluesky": {
+   "error": "",
+   "ok": true
+  }
+ },
+ "stations": {
+  "11284400": {
+   "cfs": 370.0,
+   "level": "STORM",
+   "time": "2026-12-30T17:50+00:00"
+  }
+ }
+}
